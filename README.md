@@ -72,7 +72,7 @@ Certaines données sont enregistrées par défaut.
   (il n'y a pas de retour arrière pour l'instant.)
 
 Sous le TOF, la **Balance des paiements** est calculée à partir du solde extérieur
-delta = M - X (importations - exportations) :
+delta = M - X (importations — exportations) :
 + Balance commerciale = -delta, + Solde des services = 0, = Solde des biens et services = -delta,
 + \+ Transferts = 0, = Balance courante X-M = -delta,
 + \+ Mouvements de capitaux = delta - (Bdm à l'actif de la BCdm),
@@ -114,7 +114,7 @@ Pour créer cette épargne réelle, il faut faire un profit de 25. La production
 
 Sur ces 15, il faut 5 de biens d'amortissement soit une épargne réelle de 10.
 
-Les 5 d'amortissement génèrent un profit de 5, soit une captation de 10 (5 investissement et 5 épargne)
+Les 5 d'amortissement génèrent un profit de 5, soit une captation de 10 (5 d'investissement et 5 d'épargne)
 sur 10 d'épargne, il nous reste 0 de consommation nette.
 
 Dans un système idéal, que l'on appelle smithien, l'amortissement ne génère pas
@@ -142,29 +142,58 @@ d'investissement supplémentaire, dans ces conditions, la consommation nette pas
 - M le dépense sous forme de titres ver E1,
 - La dette de M est couverte par la créance de E1 (l'équilibre comptable est un déséquilibre économique).
 ### 3 - Création de l'amortissement
-- E1 produit des biens d'investissement qu'il finance avec sa trésorerie
-- E2 produit des biens de consommation et subi une depréciation de son capital physique
-- E2 achète les biens d'investissement à E1, c'est de l'amortissement.
-- M rembourse sa dette à la banque, ce qui crée un déficit de l'écoulement
-- M consomme le reste ver E2
-- À ce niveau un profit se forme entre E1 (+) et E2 (-)
-- M sollicite un prêt excédentaire.
-- M le dépense sous forme de titres ver E1
-- E1 achète les biens à E2 qui deviennent des biens d'investissement
-- E2 rembourse sa dette
-- la dette de M se reproduit, elle est couverte par la créance de E1 (l'équilibre comptable est un déséquilibre économique)
+- E1 produit des biens d'investissement qu'il finance avec sa trésorerie,
+- E2 produit des biens de consommation et subi une depréciation de son capital physique,
+- E2 achète les biens d'investissement à E1, c'est de l'amortissement,
+- M rembourse sa dette à la banque, ce qui crée un déficit de l'écoulement,
+- M consomme le reste ver E2,
+- À ce niveau un profit se forme entre E1 (+) et E2 (-),
+- M sollicite un prêt excédentaire,
+- M le dépense sous forme de titres ver E1,
+- E1 achète les biens à E2 qui deviennent des biens d'investissement,
+- E2 rembourse sa dette,
+- la dette de M se reproduit, elle est couverte par la créance de E1 (l'équilibre comptable est un déséquilibre économique).
 
 ## Monnaie internationale
 En l'absence de banque centrale internationale, les échanges se font entre pays.
 À ce stade, il faut distinguer 2 groupes de pays :
 - ceux dont la monnaie est internationale (principalement les États-Unis),
 - ceux qui se servent de la monnaie internationale pour leurs échanges.
+Pour simplifier l'analyse, nous appellerons E3 l'entreprise exportatrice.
+BC La banque centrale de E3
+BCdm la banque centrale du reste du monde
+>les cas 1 et cas 2 ne sont pertinents que sur les opérations nettes.
 
-Exportation
+### Exportation
 - Il s'agit d'opérations de consommation intermédiaire qui décrémentent le stock
+- E3 exporte, il diminue son stock et augmente sa trésorerie,
+- Rdm Augmente ses stocks et sa dette
+- B devient créancière de BC
+- BCdm devient débitrice de BC
 
-Importation
+**cas 1** la monnaie de BCdm est considérée comme monnaie internationale
+- BC garde sa position créditrice sous forme de reserve
+
+**cas 2** la monnaie de BCdm n'est pas considérée comme monnaie internationale.
+- Rdm vend des titres à E3
+- BCdm dénoue, avec cet argent, sa position débitrice de BC
+
+### Importation
+C'est l'opération inverse de l'exportation.
 - Il s'agit d'opérations de consommation intermédiaire qui incrémentent le stock
-- Si le pays est importateur net, l'entreprise ou l'État doit émettre des titres auprès du reste du monde pour récupérer les fonds qui permettrons de payer via sa banque centrale le débit bancaire,
-- La vente de titre n'est pas attachée à une opération réelle, c'est un escompte raté ou un refinancement sans opération réelle nationale.
+- E3 importe, il augmente son stock et diminue sa trésorerie.
+- Rdm diminue son stock et augmente sa trésorerie.
+- B devient débitrice de BC,
+- BCdm devient créditrice de BC.
+
+**cas 1** la monnaie de BC n'est pas considérée comme monnaie internationale.
+- E3 vend des titres à Rdm
+- BC dénoue, avec cet argent, sa position débitrice de BCdm
+
+**cas 2** la monnaie de BCd est considérée comme monnaie internationale
+- BCdm garde sa position créditrice sous forme de reserve
+
+Si le pays est importateur net, l'entreprise ou l'État doit émettre des titres auprès du reste du monde pour récupérer les fonds qui permettront de payer via sa banque centrale le débit bancaire.
+
+La vente de titre n'est pas attachée à une opération réelle, c'est un escompte raté ou un refinancement sans opération réelle nationale.
 
